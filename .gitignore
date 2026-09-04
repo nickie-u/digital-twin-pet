@@ -153,9 +153,19 @@ activemq-data/
 .venv
 env/
 venv/
+pet_env/
+hf_cache/
+ms_cache/
+*.bin
+*.pth
+*.safetensors
 ENV/
 env.bak/
 venv.bak/
+
+*.jpg
+*.png
+.DS_Store
 
 # Spyder project settings
 .spyderproject
